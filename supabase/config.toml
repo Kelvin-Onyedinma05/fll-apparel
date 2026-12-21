@@ -1,0 +1,8 @@
+# Supabase CLI config for FLL Apparel.
+# Database Webhooks (Database -> Webhooks on public.orders) call send-order-email.
+# The function checks the x-webhook-secret header itself, so JWT verification stays off.
+
+project_id = "fll-apparel"
+
+[functions.send-order-email]
+verify_jwt = false
