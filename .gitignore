@@ -1,0 +1,10 @@
+node_modules
+dist
+shots
+*.local
+.DS_Store
+.env
+.env.local
+.env.*
+!.env.example
+*.tsbuildinfo
